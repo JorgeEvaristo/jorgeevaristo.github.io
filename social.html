@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorge Evaristo | Social</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+      .social-container {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      
+      .availability-badge {
+        display: inline-block;
+        background: linear-gradient(135deg, #00b4d8, #0077b6);
+        color: white;
+        padding: 8px 20px;
+        border-radius: 50px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        margin-bottom: 30px;
+        animation: pulse 2s infinite;
+      }
+      
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.02); opacity: 0.9; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+      
+      .social-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin: 40px 0;
+      }
+      
+      .social-btn {
+        text-decoration: none;
+        padding: 14px 28px;
+        border-radius: 60px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      
+      .social-btn:hover {
+        transform: translateY(-5px) scale(1.02);
+        filter: brightness(1.05);
+      }
+      
+      .btn-github { background: #24292f; color: white; }
+      .btn-linkedin { background: #0077b5; color: white; }
+      .btn-email { background: #ea4335; color: white; }
+      .btn-instagram { background: #e4405f; color: white; }
+      .btn-spotify { background: #1db954; color: white; }
+      
+      .email-copy {
+        margin-top: 15px;
+        font-size: 0.9rem;
+        background: var(--bg-secondary);
+        display: inline-block;
+        padding: 8px 20px;
+        border-radius: 50px;
+      }
+      
+      .email-copy code {
+        background: transparent;
+        font-size: 0.9rem;
+        user-select: all;
+      }
+      
+      .open-message {
+        background: var(--bg-secondary);
+        padding: 25px;
+        border-radius: 20px;
+        margin: 40px 0 20px;
+        border-left: 4px solid #00b4d8;
+      }
+      
+      .open-message p {
+        margin: 0 0 10px 0;
+        font-size: 1.05rem;
+        line-height: 1.6;
+      }
+      
+      .open-message strong {
+        color: #00b4d8;
+      }
+      
+      .german-badge {
+        display: inline-block;
+        background: #ffde34;
+        color: #000;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: bold;
+        margin-top: 10px;
+      }
+      
+      .divider {
+        width: 60px;
+        height: 3px;
+        background: var(--accent);
+        margin: 20px auto;
+        border-radius: 3px;
+      }
+      
+      .note {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container">
+        <div class="nav-row">
+          <a href="./index.html" class="logo"
+            ><strong>Jorge</strong> Evaristo</a
+          >
+          <ul class="nav-list">
+            <li class="nav-list__item">
+              <a href="./index.html" class="nav-list__link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./about.html" class="nav-list__link">About</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./projects.html" class="nav-list__link">Projects</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./social.html" class="nav-list__link nav-list__link--active">Social</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="section">
+      <div class="container">
+        <div class="social-container">
+          
+          <!-- Badge animado -->
+          <div class="availability-badge">
+            🌟 OPEN TO OPPORTUNITIES 🌟
+          </div>
+          
+          <h1 class="title-1">🤝 Let's Connect</h1>
+          
+          <!-- Mensaje profesional -->
+          <div class="open-message">
+            <p>✨ <strong>I'm currently open to new opportunities</strong> — whether it's a full‑time role, a freelance project, or just a coffee chat about data, sports, or rock music. <br/>
+            📍 Based in Berlin | 🌍 Open to remote or hybrid | 💬 Fluent in English & Spanish</p>
+            <p><strong>Learning German:</strong> Currently mastering the local language to better integrate and collaborate. <span class="german-badge">B1 / Beginner</span></p>
+          </div>
+          
+          <div class="divider"></div>
+          
+          <!-- Botones de redes sociales -->
+          <div class="social-buttons">
+            <a href="#" target="_blank" class="social-btn btn-github">
+              🐙 GitHub (Soon)
+            </a>
+            <a href="https://www.linkedin.com/in/jorgealejandroevaristoarredondo/?locale=en-US" target="_blank" class="social-btn btn-linkedin">
+              🔗 LinkedIn
+            </a>
+            <a href="mailto:jogea2448@gmail.com" class="social-btn btn-email">
+              📧 Email
+            </a>
+            <a href="https://www.instagram.com/george2462?igsh=MWxlMGhrcWgzOHF3eg%3D%3D" target="_blank" class="social-btn btn-instagram">
+              📸 Instagram
+            </a>
+            <a href="https://open.spotify.com/intl-es/track/1Vej0qeQ3ioKwpI6FUbRv1?si=26b8c8f7aa824b35" target="_blank" class="social-btn btn-spotify">
+              ⚡ My motivation track
+            </a>
+          </div>
+          
+          <!-- Texto para copiar el email manualmente (por si mailto no funciona) -->
+          <div class="email-copy">
+            📋 Or copy my email: <code>jogea2448@gmail.com</code>
+          </div>
+          
+          <!-- Nota final -->
+          <div class="note">
+            <p>💬 <em>"Data tells stories. I just help translate them."</em></p>
+            <p>📍 Berlin, Germany</p>
+          </div>
+          
+        </div>
+      </div>
+    </main>
+
+
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

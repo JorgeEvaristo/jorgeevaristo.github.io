@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorge Evaristo | Home</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+      .header__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+      }
+      
+      .profile-photo {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 2rem;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        border: 3px solid var(--accent);
+      }
+      
+      .btn-cv {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--accent), #5a67d8);
+        color: white;
+        padding: 14px 35px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        margin-top: 1.5rem;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      }
+      
+      .btn-cv:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        filter: brightness(1.05);
+      }
+      
+      .header__title {
+        margin-bottom: 1rem;
+      }
+      
+      .header__text {
+        margin-bottom: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container">
+        <div class="nav-row">
+          <a href="./index.html" class="logo"
+            ><strong>Jorge</strong> Evaristo</a
+          >
+          <ul class="nav-list">
+            <li class="nav-list__item">
+              <a href="./index.html" class="nav-list__link nav-list__link--active">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./about.html" class="nav-list__link">About</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./projects.html" class="nav-list__link">Projects</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./social.html" class="nav-list__link">Social</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="header__wrapper">
+        <img src="./img/portafolio_image.jpeg" alt="Jorge Evaristo" class="profile-photo" />
+        
+        <h1 class="header__title">
+          <strong>Hi, I'm <em>Jorge Evaristo</em></strong
+          ><br />
+          a Data Analyst
+        </h1>
+        <div class="header__text">
+          <p>Driven by curiosity and the thrill of turning data into meaningful stories.</p>
+        </div>
+        
+        <a href="./path/to/your-cv.pdf" class="btn-cv" download>
+          📄 Download CV
+        </a>
+      </div>
+    </header>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

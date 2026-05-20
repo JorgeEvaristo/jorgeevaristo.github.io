@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorge Evaristo | Projects</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+      .project-card {
+        background: var(--bg-secondary);
+        border-radius: 16px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      }
+      
+      .project-image {
+        width: 100%;
+        height: 200px;
+        overflow: hidden;
+        cursor: pointer;
+      }
+      
+      .project-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+      
+      .project-image img:hover {
+        transform: scale(1.05);
+      }
+      
+      .project-content {
+        padding: 1.5rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .project-title {
+        font-size: 1.3rem;
+        margin-bottom: 0.8rem;
+        color: var(--text-primary);
+      }
+      
+      .project-description {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+        color: var(--text-secondary);
+      }
+      
+      .project-description p {
+        margin-bottom: 0.8rem;
+      }
+      
+      .project-insight {
+        background: rgba(100,108,255,0.1);
+        padding: 0.8rem;
+        border-radius: 10px;
+        margin: 0.8rem 0;
+        font-size: 0.9rem;
+        border-left: 3px solid var(--accent);
+      }
+      
+      .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 1rem 0;
+      }
+      
+      .project-tag {
+        background: var(--accent);
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.7rem;
+        font-weight: 500;
+        color: white;
+      }
+      
+      .project-links {
+        display: flex;
+        gap: 15px;
+        margin-top: auto;
+        padding-top: 1rem;
+      }
+      
+      .project-links a {
+        text-decoration: none;
+        font-size: 0.85rem;
+        color: var(--accent);
+        transition: opacity 0.3s;
+      }
+      
+      .project-links a:hover {
+        opacity: 0.7;
+      }
+      
+      .lightbox {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.9);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+      }
+      
+      .lightbox.active {
+        display: flex;
+      }
+      
+      .lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 8px;
+      }
+      
+      .close-lightbox {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        color: white;
+        font-size: 2rem;
+        cursor: pointer;
+        background: none;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container">
+        <div class="nav-row">
+          <a href="./index.html" class="logo"
+            ><strong>Jorge</strong> Evaristo</a
+          >
+          <ul class="nav-list">
+            <li class="nav-list__item">
+              <a href="./index.html" class="nav-list__link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./about.html" class="nav-list__link">About</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./projects.html" class="nav-list__link nav-list__link--active">Projects</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./social.html" class="nav-list__link">Social</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="section">
+      <div class="container">
+        <h1 class="title-1">📊 My Projects</h1>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 40px;">
+          
+          <!-- ========================================== -->
+          <!-- PROJECT 1: Suicide Rates Overview          -->
+          <!-- ========================================== -->
+          <div class="project-card">
+            <div class="project-image" onclick="openLightbox('./img/mapa_tableau.png')">
+              <img src="./img/mapa_tableau.png" alt="Suicide Rates World Map - Tableau">
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Suicide Rates Overview (1985-2016)</h3>
+              <div class="project-description">
+                <p>Suicide is one of the biggest challenges in healthcare — and one of the most invisible. According to the WHO, more than 700,000 people die by suicide every year.</p>
+                <p>This project started with a simple question: <strong>What can the data tell us about patterns and high-risk factors?</strong> Using a Kaggle dataset (27,000+ rows, 100+ countries), I built dashboards in Tableau and integrated Python (TabPy) to classify countries by risk level.</p>
+              </div>
+              <div class="project-insight">
+                💡 <strong>Key insight:</strong> High-income countries don't always have low suicide rates. Some of the poorest countries show surprising resilience.
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">🐍 Python</span>
+                <span class="project-tag">📊 Tableau</span>
+                <span class="project-tag">🔗 TabPy</span>
+              </div>
+              <div class="project-links">
+                <a href="#" onclick="openLightbox('./img/DB_p1.png'); return false;">🔍 View Dashboard</a>
+                <a href="#" onclick="openLightbox('./img/ML_Python.png'); return false;">🤖 View ML Classification</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- PROJECT 2: Weather Prediction (ML)         -->
+          <!-- ========================================== -->
+          <div class="project-card">
+            <div class="project-image" onclick="openLightbox('./img/Random Forest.png')">
+              <img src="./img/Random Forest.png" alt="Random Forest Model - Temperature Prediction">
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Daily Minimum Temperatures Prediction</h3>
+              <div class="project-description">
+                <p>This project analyzed daily minimum temperatures across different years with the goal of predicting future temperatures using Machine Learning models like Linear Regression and Random Forest Regressor. This is important for sectors like agriculture, climate change studies, and urban planning.</p>
+                <p>I prepared the data by creating new features (season, day of the week, etc.) and compared two models. Based on performance metrics, I selected the best one. I also used GridSearchCV for hyperparameter tuning and analyzed feature importance to understand what affects temperature the most.</p>
+              </div>
+              <div class="project-insight">
+                🤖 <strong>What I learned:</strong> Models can always be improved with more data, more features, or better techniques. The real value is not just the prediction, but the ability to make decisions based on data — something AI can't replace.
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">🐍 Pandas/NumPy</span>
+                <span class="project-tag">📊 Seaborn/Matplotlib</span>
+                <span class="project-tag">🤖 Linear Regression</span>
+                <span class="project-tag">🌲 Random Forest</span>
+                <span class="project-tag">⚙️ GridSearchCV</span>
+              </div>
+              <div class="project-links">
+                <a href="#" onclick="openLightbox('./img/Feature Importance.png'); return false;">🔍 View Feature Importance</a>
+                <a href="https://github.com/JorgeEvaristo/Weather-Dataset/blob/main/Jorge%20Evaristo%20-%20Final%20Assignment_Fundamentals%202025.ipynb" target="_blank">📓 View Notebook (GitHub)</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- PROJECT 3: Coming soon                     -->
+          <!-- ========================================== -->
+          <div class="project-card coming-soon">
+            <div class="project-image">
+              🚧
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">More projects coming soon</h3>
+              <div class="project-description">
+                <p>I'm currently reviewing my work from my Master's and selecting the best pieces to showcase here.</p>
+                <p>My goal is to share projects that show not just what I did, but how I think and solve problems with data.</p>
+              </div>
+              <div class="project-tags">
+                <span class="project-tag">✨ In progress</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Lightbox para ver imágenes en grande -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <button class="close-lightbox" onclick="closeLightbox()">✕</button>
+      <img id="lightbox-img" src="" alt="Screenshot ampliada">
+    </div>
+
+    <script>
+      function openLightbox(imgSrc) {
+        document.getElementById('lightbox-img').src = imgSrc;
+        document.getElementById('lightbox').classList.add('active');
+      }
+      
+      function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('active');
+      }
+    </script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

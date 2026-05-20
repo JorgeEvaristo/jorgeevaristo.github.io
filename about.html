@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorge Evaristo | About Me</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <style>
+      /* Estilos mejorados para una lectura más agradable */
+      .about-content {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      
+      .about-content p {
+        margin-bottom: 1.2rem;
+        line-height: 1.7;
+        font-size: 1.05rem;
+      }
+      
+      .highlight {
+        background: linear-gradient(120deg, rgba(100,108,255,0.2) 0%, rgba(100,108,255,0.1) 100%);
+        padding: 0.2rem 0.4rem;
+        border-radius: 8px;
+        font-weight: 500;
+      }
+      
+      .story-highlight {
+        background: var(--bg-secondary);
+        padding: 1.5rem;
+        border-radius: 16px;
+        margin: 1.5rem 0;
+        border-left: 4px solid var(--accent);
+        font-style: italic;
+      }
+      
+      .timeline-item {
+        margin-bottom: 1.8rem;
+        padding-left: 1.5rem;
+        border-left: 3px solid var(--accent);
+        transition: all 0.3s ease;
+      }
+      
+      .timeline-item:hover {
+        border-left-color: #ff6b6b;
+        padding-left: 1.8rem;
+      }
+      
+      .timeline-item h3 {
+        margin-bottom: 0.3rem;
+        font-size: 1.2rem;
+      }
+      
+      .timeline-item p {
+        margin-bottom: 0.2rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+      
+      .driver-card, .goal {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-align: center;
+      }
+      
+      .driver-card:hover, .goal:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      }
+      
+      .driver-card h3, .goal h3 {
+        margin-bottom: 0.8rem;
+        font-size: 1.3rem;
+      }
+      
+      .driver-card p, .goal ul {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        text-align: left;
+      }
+      
+      .goal ul {
+        margin-top: 0.8rem;
+        padding-left: 1.2rem;
+      }
+      
+      .goal li {
+        margin-bottom: 0.5rem;
+      }
+      
+      .beyond-content {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      
+      .beyond-content p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin-bottom: 1rem;
+      }
+      
+      .beyond-highlight {
+        background: linear-gradient(135deg, var(--bg-secondary) 0%, transparent 100%);
+        padding: 1rem;
+        border-radius: 20px;
+        margin: 1rem 0;
+      }
+      
+      .section-subtitle {
+        text-align: center;
+        color: var(--text-secondary);
+        margin-bottom: 2rem;
+        font-size: 1.1rem;
+      }
+      
+      .grid-2cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+        margin-top: 30px;
+      }
+      
+      .quote {
+        font-size: 1.2rem;
+        font-weight: 500;
+        text-align: center;
+        margin: 2rem 0;
+        padding: 1rem;
+        background: var(--bg-secondary);
+        border-radius: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container">
+        <div class="nav-row">
+          <a href="./index.html" class="logo"
+            ><strong>Jorge</strong> Evaristo</a
+          >
+          <ul class="nav-list">
+            <li class="nav-list__item">
+              <a href="./index.html" class="nav-list__link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./about.html" class="nav-list__link nav-list__link--active">About</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./projects.html" class="nav-list__link">Projects</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="./social.html" class="nav-list__link">Social</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="section">
+      <div class="container">
+        
+        <!-- ========================================== -->
+        <!-- ABOUT ME - Versión atractiva y escaneable  -->
+        <!-- ========================================== -->
+        <section style="margin-bottom: 70px;">
+          <h2 class="title-1">✨ About Me</h2>
+          <div class="about-content">
+            <p><strong>👋 I'm Jorge Evaristo</strong> — a Data Analyst with a background in International Business, a curiosity that never sits still, and a personality that doesn't take life too seriously.</p>
+            
+            <p>🎯 My journey into data started <strong class="highlight">almost by accident</strong>. While studying International Business at <strong>Tecnológico de Monterrey</strong>, I joined a global innovation company as a Research Intern. I worked with international clients, spent most of my days in English, and a colleague introduced me to <strong>SQL and Looker Studio</strong>. That tiny moment opened a huge door.</p>
+            
+            <div class="story-highlight">
+              <p>💡 <strong>One of my proudest moments</strong> — discovering a licensing inconsistency through SQL that had gone unnoticed for years. A small insight with a big business impact.</p>
+            </div>
+            
+            <p>📈 I eventually became a <strong>Program Manager</strong>, where I spent over two and a half years helping clients understand the platform, translating technical concepts into human language, and working closely with engineers. But what truly hooked me was <strong>building interactive dashboards</strong> that showed real‑time results. Seeing those dashboards generate value (and revenue) made me realize something important: <strong>I didn't just like data — I loved what data could do.</strong></p>
+            
+            <p>✈️ That curiosity pushed me to make a big move: <strong>I relocated to Berlin to pursue a Master's in Data Analytics at BSBI.</strong></p>
+            
+            <p>🧠 Here, I've been diving into <strong>Python, data cleaning, Tableau, Machine Learning, Computer Vision, Data Warehousing</strong>, and more. I don't claim to master everything yet, but I'm genuinely excited about the process. I love learning, experimenting, and building things that make sense.</p>
+            
+            <div class="quote">
+              "I didn't just like data — I loved what data could do."
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- MY JOURNEY - Timeline visual y atractiva   -->
+        <!-- ========================================== -->
+        <section style="margin-bottom: 70px;">
+          <h2 class="title-1">🗺️ My Journey</h2>
+          <p class="section-subtitle">From Mexico to Berlin — every step shaped who I am today</p>
+          <div class="journey-timeline">
+            <div class="timeline-item">
+              <h3>🎓 2017-2022 · International Business — Tecnológico de Monterrey</h3>
+              <p>📍 Mexico</p>
+              <p>Where everything began. Learned strategy, global thinking, and how to work with people from everywhere.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>🔍 2022 · Research Intern — First contact with data</h3>
+              <p>💼 Global innovation company | 📍 Mexico</p>
+              <p>Worked with international clients, learned SQL and Looker Studio, discovered the magic of insights.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>📊 2023-2025 · Program Manager — Turning curiosity into impact</h3>
+              <p>💼 Same company | 📍 Mexico</p>
+              <p>Became the platform expert, built dashboards, collaborated with engineers, and uncovered a licensing issue that saved the company from long‑term losses.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>✈️ 2025 · Moved to Berlin — A new chapter</h3>
+              <p>📍 Germany</p>
+              <p>Packed my life, crossed the ocean, and embraced a new culture, language, and way of thinking.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>📚 2025-2026 · Master's in Data Analytics — BSBI</h3>
+              <p>📍 Berlin, Germany</p>
+              <p>Diving into Python, ML, data cleaning, visualization, and everything that fuels my curiosity.</p>
+            </div>
+            <div class="timeline-item">
+              <h3>🚀 2026 · Today — Building, learning, growing</h3>
+              <p>📍 Berlin, Germany</p>
+              <p>Creating projects, expanding my skills, and shaping the analyst I want to become.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- WHAT DRIVES ME - Con emojis y centrado     -->
+        <!-- ========================================== -->
+        <section style="margin-bottom: 70px;">
+          <h2 class="title-1">🔥 What Drives Me</h2>
+          <p class="section-subtitle">Curiosity, impact, and the joy of discovering the unexpected</p>
+          <div class="grid-2cols">
+            <div class="driver-card" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>🔍 Curiosity</h3>
+              <p>The kind that makes you ask "why?" one more time when everyone else stops. I love understanding how things work and finding patterns in chaos.</p>
+            </div>
+            <div class="driver-card" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>📊 Solving real problems</h3>
+              <p>Turning messy information into something clear and useful. Helping teams make better decisions and building things that create value.</p>
+            </div>
+            <div class="driver-card" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>🤝 People & collaboration</h3>
+              <p>I enjoy working with people, learning from them, and contributing with a mix of analysis, creativity, and empathy.</p>
+            </div>
+            <div class="driver-card" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>💡 Making things better</h3>
+              <p>At the core, what drives me is simple: I want to use data to make things better — for teams, for companies, and for people.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- BEYOND DATA - Personalidad y hobbies       -->
+        <!-- ========================================== -->
+        <section style="margin-bottom: 70px;">
+          <h2 class="title-1">🎸 Beyond Data</h2>
+          <div class="beyond-content">
+            <div class="beyond-highlight">
+              <p>⚡ I'm more than dashboards and SQL queries.</p>
+            </div>
+            <p>🏀 I love <strong>sports</strong> — soccer, basketball, American football. <br />
+            🎸 I can talk about <strong>rock music</strong> for hours. <br />
+            📚 I enjoy <strong>reading, learning languages, exploring new places</strong>, and connecting with people.</p>
+            <p>😄 I'm easygoing, curious, and <strong>I laugh at myself often</strong>. I like good conversations, good energy, and yes… <strong>a good beer 🍻</strong>. Especially in Berlin, where trying new ones feels like part of the cultural experience.</p>
+            <p>✨ These things shape how I work: <strong>open‑minded, collaborative, and always ready to learn something new.</strong></p>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- MY GOALS - Claras, organizadas, con emojis -->
+        <!-- ========================================== -->
+        <section style="margin-bottom: 40px;">
+          <h2 class="title-1">🎯 My Goals</h2>
+          <p class="section-subtitle">Where I'm heading and what I'm building toward</p>
+          <div class="grid-2cols">
+            <div class="goal" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>📆 Short‑Term</h3>
+              <ul>
+                <li>🔌 Learn APIs & web scraping</li>
+                <li>🏗️ Build end‑to‑end data projects</li>
+                <li>🤖 Improve ML foundations</li>
+              </ul>
+            </div>
+            <div class="goal" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>🚀 Long‑Term</h3>
+              <ul>
+                <li>🎯 Become a full end‑to‑end Data Analyst</li>
+                <li>🏢 Work where data drives real decisions</li>
+                <li>🛠️ Build tools that help companies grow</li>
+                <li> Develop my career</li>
+              </ul>
+            </div>
+            <div class="goal" style="padding: 25px; border-radius: 16px; background: var(--bg-secondary);">
+              <h3>📚 Continuous Learning</h3>
+              <ul>
+                <li>🐍 Keep exploring Python & ML</li>
+                <li>☁️ Learn cloud technologies</li>
+                <li>✨ Stay curious, creative, and keep building</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
